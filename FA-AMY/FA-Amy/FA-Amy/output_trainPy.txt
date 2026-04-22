@@ -1,0 +1,185 @@
+(FA-AMY) estudiantes@arya:~/Virginia/FA_Amy_predictor/FA-AMY/FA-Amy/FA-Amy$ CUDA_LAUNCH_BLOCKING=1 python3 Train.py
+use cuda: True
+
+--- Fold 1 ---
+Epoch 1: Val BA improved to 0.7638, but still in warm-up (no save).
+Epoch 2: Val BA improved to 0.7802, but still in warm-up (no save).
+Epoch 3: Val BA improved to 0.7802, but still in warm-up (no save).
+Epoch 4: Val BA improved to 0.8418, but still in warm-up (no save).
+Epoch 5: Val BA improved to 0.8458, but still in warm-up (no save).
+Epoch 6: Val BA improved to 0.8561, but still in warm-up (no save).
+Epoch 7: Val BA improved to 0.8828, but still in warm-up (no save).
+Epoch 8: Val BA improved to 0.8746, but still in warm-up (no save).
+Epoch 9: Val BA improved to 0.8849, but still in warm-up (no save).
+Epoch 10: Val BA improved to 0.8664, but still in warm-up (no save).
+Epoch 11: Val BA improved to 0.8500, but still in warm-up (no save).
+Epoch 12: Val BA improved to 0.8315, but still in warm-up (no save).
+Epoch 13: Val BA improved to 0.8479, but still in warm-up (no save).
+Epoch 14: Val BA improved to 0.8604, but still in warm-up (no save).
+Epoch 15: Val BA improved to 0.8685, but still in warm-up (no save).
+Epoch 16: Val BA improved to 0.8315, model saved.
+Epoch 17: Val BA improved to 0.8418, model saved.
+Epoch 18: No improvement, wait = 1/10
+Epoch 19: No improvement, wait = 2/10
+Epoch 20: No improvement, wait = 3/10
+Epoch 21: No improvement, wait = 4/10
+Epoch 22: No improvement, wait = 5/10
+Epoch 23: No improvement, wait = 6/10
+Epoch 24: No improvement, wait = 7/10
+Epoch 25: No improvement, wait = 8/10
+Epoch 26: No improvement, wait = 9/10
+Epoch 27: No improvement, wait = 10/10
+Early stopping triggered after 27 epochs.
+Fold 1 Best Model --- SN:0.815 SP:0.869 ACC:0.852 BA:0.842 MCC:0.665 Pre:0.733 AUROC:0.942 G-mean:0.841 F1:0.772
+
+--- Fold 2 ---
+Epoch 1: Val BA improved to 0.6691, but still in warm-up (no save).
+Epoch 2: Val BA improved to 0.7307, but still in warm-up (no save).
+Epoch 3: Val BA improved to 0.7307, but still in warm-up (no save).
+Epoch 4: Val BA improved to 0.7328, but still in warm-up (no save).
+Epoch 5: Val BA improved to 0.7802, but still in warm-up (no save).
+Epoch 6: Val BA improved to 0.7802, but still in warm-up (no save).
+Epoch 7: Val BA improved to 0.8048, but still in warm-up (no save).
+Epoch 8: Val BA improved to 0.7760, but still in warm-up (no save).
+Epoch 9: Val BA improved to 0.7905, but still in warm-up (no save).
+Epoch 10: Val BA improved to 0.8069, but still in warm-up (no save).
+Epoch 11: Val BA improved to 0.8109, but still in warm-up (no save).
+Epoch 12: Val BA improved to 0.8254, but still in warm-up (no save).
+Epoch 13: Val BA improved to 0.8069, but still in warm-up (no save).
+Epoch 14: Val BA improved to 0.8276, but still in warm-up (no save).
+Epoch 15: Val BA improved to 0.8254, but still in warm-up (no save).
+Epoch 16: Val BA improved to 0.8418, model saved.
+Epoch 17: No improvement, wait = 1/10
+Epoch 18: No improvement, wait = 2/10
+Epoch 19: Val BA improved to 0.8440, model saved.
+Epoch 20: No improvement, wait = 1/10
+Epoch 21: No improvement, wait = 2/10
+Epoch 22: Val BA improved to 0.8685, model saved.
+Epoch 23: No improvement, wait = 1/10
+Epoch 24: No improvement, wait = 2/10
+Epoch 25: No improvement, wait = 3/10
+Epoch 26: No improvement, wait = 4/10
+Epoch 27: No improvement, wait = 5/10
+Epoch 28: Val BA improved to 0.8849, model saved.
+Epoch 29: No improvement, wait = 1/10
+Epoch 30: No improvement, wait = 2/10
+Epoch 31: No improvement, wait = 3/10
+Epoch 32: No improvement, wait = 4/10
+Epoch 33: No improvement, wait = 5/10
+Epoch 34: No improvement, wait = 6/10
+Epoch 35: No improvement, wait = 7/10
+Epoch 36: No improvement, wait = 8/10
+Epoch 37: No improvement, wait = 9/10
+Epoch 38: No improvement, wait = 10/10
+Early stopping triggered after 38 epochs.
+Fold 2 Best Model --- SN:0.852 SP:0.918 ACC:0.898 BA:0.885 MCC:0.762 Pre:0.821 AUROC:0.925 G-mean:0.884 F1:0.836
+
+--- Fold 3 ---
+Epoch 1: Val BA improved to 0.7919, but still in warm-up (no save).
+Epoch 2: Val BA improved to 0.7727, but still in warm-up (no save).
+Epoch 3: Val BA improved to 0.8329, but still in warm-up (no save).
+Epoch 4: Val BA improved to 0.8219, but still in warm-up (no save).
+Epoch 5: Val BA improved to 0.8439, but still in warm-up (no save).
+Epoch 6: Val BA improved to 0.8301, but still in warm-up (no save).
+Epoch 7: Val BA improved to 0.8824, but still in warm-up (no save).
+Epoch 8: Val BA improved to 0.8329, but still in warm-up (no save).
+Epoch 9: Val BA improved to 0.8878, but still in warm-up (no save).
+Epoch 10: Val BA improved to 0.8326, but still in warm-up (no save).
+Epoch 11: Val BA improved to 0.8518, but still in warm-up (no save).
+Epoch 12: Val BA improved to 0.8632, but still in warm-up (no save).
+Epoch 13: Val BA improved to 0.8878, but still in warm-up (no save).
+Epoch 14: Val BA improved to 0.8326, but still in warm-up (no save).
+Epoch 15: Val BA improved to 0.9042, but still in warm-up (no save).
+Epoch 16: Val BA improved to 0.8632, model saved.
+Epoch 17: No improvement, wait = 1/10
+Epoch 18: No improvement, wait = 2/10
+Epoch 19: No improvement, wait = 3/10
+Epoch 20: Val BA improved to 0.8714, model saved.
+Epoch 21: No improvement, wait = 1/10
+Epoch 22: No improvement, wait = 2/10
+Epoch 23: No improvement, wait = 3/10
+Epoch 24: No improvement, wait = 4/10
+Epoch 25: No improvement, wait = 5/10
+Epoch 26: No improvement, wait = 6/10
+Epoch 27: No improvement, wait = 7/10
+Epoch 28: No improvement, wait = 8/10
+Epoch 29: No improvement, wait = 9/10
+Epoch 30: No improvement, wait = 10/10
+Early stopping triggered after 30 epochs.
+Fold 3 Best Model --- SN:0.923 SP:0.820 ACC:0.851 BA:0.871 MCC:0.693 Pre:0.686 AUROC:0.955 G-mean:0.870 F1:0.787
+
+--- Fold 4 ---
+Epoch 1: Val BA improved to 0.7998, but still in warm-up (no save).
+Epoch 2: Val BA improved to 0.8137, but still in warm-up (no save).
+Epoch 3: Val BA improved to 0.8272, but still in warm-up (no save).
+Epoch 4: Val BA improved to 0.8162, but still in warm-up (no save).
+Epoch 5: Val BA improved to 0.8272, but still in warm-up (no save).
+Epoch 6: Val BA improved to 0.8518, but still in warm-up (no save).
+Epoch 7: Val BA improved to 0.8301, but still in warm-up (no save).
+Epoch 8: Val BA improved to 0.8436, but still in warm-up (no save).
+Epoch 9: Val BA improved to 0.8629, but still in warm-up (no save).
+Epoch 10: Val BA improved to 0.8436, but still in warm-up (no save).
+Epoch 11: Val BA improved to 0.8383, but still in warm-up (no save).
+Epoch 12: Val BA improved to 0.8629, but still in warm-up (no save).
+Epoch 13: Val BA improved to 0.8711, but still in warm-up (no save).
+Epoch 14: Val BA improved to 0.8629, but still in warm-up (no save).
+Epoch 15: Val BA improved to 0.8711, but still in warm-up (no save).
+Epoch 16: Val BA improved to 0.8518, model saved.
+Epoch 17: Val BA improved to 0.8629, model saved.
+Epoch 18: Val BA improved to 0.8711, model saved.
+Epoch 19: No improvement, wait = 1/10
+Epoch 20: No improvement, wait = 2/10
+Epoch 21: No improvement, wait = 3/10
+Epoch 22: No improvement, wait = 4/10
+Epoch 23: No improvement, wait = 5/10
+Epoch 24: No improvement, wait = 6/10
+Epoch 25: No improvement, wait = 7/10
+Epoch 26: No improvement, wait = 8/10
+Epoch 27: No improvement, wait = 9/10
+Epoch 28: No improvement, wait = 10/10
+Early stopping triggered after 28 epochs.
+Fold 4 Best Model --- SN:0.808 SP:0.934 ACC:0.897 BA:0.871 MCC:0.751 Pre:0.840 AUROC:0.945 G-mean:0.869 F1:0.824
+
+--- Fold 5 ---
+Epoch 1: Val BA improved to 0.7916, but still in warm-up (no save).
+Epoch 2: Val BA improved to 0.8354, but still in warm-up (no save).
+Epoch 3: Val BA improved to 0.7970, but still in warm-up (no save).
+Epoch 4: Val BA improved to 0.8190, but still in warm-up (no save).
+Epoch 5: Val BA improved to 0.8575, but still in warm-up (no save).
+Epoch 6: Val BA improved to 0.8657, but still in warm-up (no save).
+Epoch 7: Val BA improved to 0.8985, but still in warm-up (no save).
+Epoch 8: Val BA improved to 0.8931, but still in warm-up (no save).
+Epoch 9: Val BA improved to 0.8931, but still in warm-up (no save).
+Epoch 10: Val BA improved to 0.9095, but still in warm-up (no save).
+Epoch 11: Val BA improved to 0.9095, but still in warm-up (no save).
+Epoch 12: Val BA improved to 0.9042, but still in warm-up (no save).
+Epoch 13: Val BA improved to 0.9042, but still in warm-up (no save).
+Epoch 14: Val BA improved to 0.9124, but still in warm-up (no save).
+Epoch 15: Val BA improved to 0.9013, but still in warm-up (no save).
+Epoch 16: Val BA improved to 0.9124, model saved.
+Epoch 17: No improvement, wait = 1/10
+Epoch 18: No improvement, wait = 2/10
+Epoch 19: No improvement, wait = 3/10
+Epoch 20: No improvement, wait = 4/10
+Epoch 21: No improvement, wait = 5/10
+Epoch 22: No improvement, wait = 6/10
+Epoch 23: No improvement, wait = 7/10
+Epoch 24: No improvement, wait = 8/10
+Epoch 25: No improvement, wait = 9/10
+Epoch 26: No improvement, wait = 10/10
+Early stopping triggered after 26 epochs.
+Fold 5 Best Model --- SN:0.923 SP:0.902 ACC:0.908 BA:0.912 MCC:0.794 Pre:0.800 AUROC:0.953 G-mean:0.912 F1:0.857
+
+===== 5-Fold Cross Validation Summary =====
+SN: 0.8641 ± 0.0504
+SP: 0.8885 ± 0.0407
+ACC: 0.8810 ± 0.0245
+BA: 0.8763 ± 0.0229
+MCC: 0.7331 ± 0.0471
+Pre: 0.7761 ± 0.0578
+Gmean: 0.8753 ± 0.0231
+F1: 0.8152 ± 0.0315
+AUROC: 0.9441 ± 0.0105
+
+Best model chosen from fold with BA = 0.9124: /home/estudiantes/Virginia/FA_Amy_predictor/FA-AMY/FA-Amy/FA-Amy/../Model-saved/best_fold4.pth
+Final best model saved to /home/estudiantes/Virginia/FA_Amy_predictor/FA-AMY/FA-Amy/FA-Amy/../Model-saved/final_best_model.pth
