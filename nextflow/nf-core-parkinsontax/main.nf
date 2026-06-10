@@ -13,7 +13,8 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 */
 
-include { PARKINSONTAX  } from './workflows/parkinsontax'
+include { PARKINSONTAX      } from './workflows/parkinsontax'
+include { PREPROCESSING    } from './workflows/preprocessing'
 include { PIPELINE_INITIALISATION } from './subworkflows/local/utils_nfcore_parkinsontax_pipeline'
 include { PIPELINE_COMPLETION     } from './subworkflows/local/utils_nfcore_parkinsontax_pipeline'
 include { getGenomeAttribute      } from './subworkflows/local/utils_nfcore_parkinsontax_pipeline'
@@ -81,6 +82,11 @@ workflow {
         params.help_full,
         params.show_hidden
     )
+
+    //
+    // WORKFLOW: Run preprocessing (QC trimming and host filtering)
+    //
+    PREPROCESSING()
 
     //
     // WORKFLOW: Run main workflow
