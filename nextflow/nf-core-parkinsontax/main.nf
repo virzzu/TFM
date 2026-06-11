@@ -13,7 +13,7 @@
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 */
 
-include { PARKINSONTAX      } from './workflows/parkinsontax'
+include { MULTIQCREPORT     } from './subworkflows/nf-core/multiqcreport'
 include { PREPROCESSING    } from './workflows/preprocessing'
 include { PIPELINE_INITIALISATION } from './subworkflows/local/utils_nfcore_parkinsontax_pipeline'
 include { PIPELINE_COMPLETION     } from './subworkflows/local/utils_nfcore_parkinsontax_pipeline'
@@ -47,9 +47,9 @@ workflow NFCORE_PARKINSONTAX {
     main:
 
     //
-    // WORKFLOW: Run pipeline
+    // SUBWORKFLOW: Run MultiQC reporting
     //
-    PARKINSONTAX (
+    MULTIQCREPORT (
         samplesheet,
         params.multiqc_config,
         params.multiqc_logo,
@@ -57,7 +57,7 @@ workflow NFCORE_PARKINSONTAX {
         params.outdir,
     )
     emit:
-    multiqc_report = PARKINSONTAX.out.multiqc_report // channel: /path/to/multiqc_report.html
+    multiqc_report = MULTIQCREPORT.out.multiqc_report // channel: /path/to/multiqc_report.html
 }
 /*
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -89,10 +89,12 @@ workflow {
     PREPROCESSING()
 
     //
-    // WORKFLOW: Run main workflow
+    // WORKFLOW: Run main workflow with auto-generated or provided samplesheet
     //
+    def samplesheet_input = params.input ? PIPELINE_INITIALISATION.out.samplesheet : PREPROCESSING.out.samplesheet
+    
     NFCORE_PARKINSONTAX (
-        PIPELINE_INITIALISATION.out.samplesheet
+        samplesheet_input
     )
     //
     // SUBWORKFLOW: Run completion tasks

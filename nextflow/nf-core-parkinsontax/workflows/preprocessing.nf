@@ -7,6 +7,7 @@
 include { INPUT_CHECK          } from '../subworkflows/local/input_check'
 include { FASTP                } from '../modules/local/fastp/fastp'
 include { BOWTIE2_HOST         } from '../modules/local/bowtie2_host/bowtie2_host'
+include { GENERATE_SAMPLESHEET } from '../modules/local/generate_samplesheet/generate_samplesheet'
 
 /*
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -43,10 +44,16 @@ workflow PREPROCESSING {
         final_reads = FASTP.out.reads
     }
 
+    //
+    // PROCESS: Generate samplesheet CSV for downstream analysis
+    //
+    GENERATE_SAMPLESHEET(final_reads.collect())
+
     emit:
     reads    = final_reads             // channel: [ val(sample_id), path(reads) ]
     fastp_json = FASTP.out.json        // channel: [ val(sample_id), path(json) ]
     fastp_html = FASTP.out.html        // channel: [ val(sample_id), path(html) ]
+    samplesheet = GENERATE_SAMPLESHEET.out.samplesheet  // channel: [ path(samplesheet.csv) ]
     versions = ch_versions             // channel: [ versions.yml ]
 }
 
